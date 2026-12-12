@@ -17,6 +17,7 @@ Orynth 的隐私政策与支持页静态站点，托管在 GitHub Pages：
 
 - 支持邮箱：`hdwydh@outlook.com`
 - GitHub Issues：`https://github.com/hdwydh/orynth-legal/issues`
+- 隐私页/支持页都有 `#zh` / `#en` 锚点；App 内 About 会按当前语言打开对应段。中英文冲突时以中文版本为准。
 
 如需更换邮箱，改 `privacy/index.html` 与 `support/index.html` 两处即可。
 
