@@ -61,7 +61,7 @@ https://hdwydh.github.io/orynth-legal/support/
 
 如果以后需要重新启用：仓库 → **Settings** → **Pages** → **Source** 选 `Deploy from a branch` → `main` / `(root)` → Save。
 
-> 站点内链接都是**相对路径**，项目站点（带 `/orynth-legal/` 前缀）和自定义域名都能正常工作。
+> 站点内链接都是**相对路径**，使用 GitHub Pages 默认地址 `https://hdwydh.github.io/orynth-legal/`。
 
 ## 4. 填入 App Store Connect
 
@@ -73,29 +73,9 @@ https://hdwydh.github.io/orynth-legal/support/
 
 外部 TestFlight 也需要 Privacy Policy URL。
 
-## 5. 可选：绑定 `orynth.app`
-
-如果 `orynth.app` 归你所有：
-
-1. 在仓库根目录添加 `CNAME` 文件，内容为：
-
-   ```text
-   orynth.app
-   ```
-
-2. 在域名 DNS 服务商配置 GitHub Pages：
-   - 根域名 `@` 的 A 记录：`185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153`
-   - `www` 的 CNAME：`hdwydh.github.io`
-3. 回到 GitHub Pages 设置，填写 Custom domain `orynth.app`，勾选 **Enforce HTTPS**。
-4. 生效后使用：
-
-   ```text
-   https://orynth.app/privacy/
-   https://orynth.app/support/
-   ```
-
-## 6. 当前限制
+## 5. 当前限制
 
 - 页面是静态 HTML，不收集访问数据，不含分析脚本。
 - `assets/icon.png` 是 App 图标，仅用于页面品牌展示。
 - 隐私政策/支持页的可访问性检查：直接打开两个 URL，确认 HTTPS、手机宽度排版、`mailto:` 和 GitHub Issues 链接。
+- 站点不绑定自定义域名，统一使用 GitHub Pages 默认地址。
