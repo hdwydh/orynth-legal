@@ -28,7 +28,7 @@ Orynth 的隐私政策与支持页静态站点，托管在 GitHub Pages：
 # 在一个临时目录克隆空仓库
 git clone git@github.com:hdwydh/orynth-legal.git /tmp/orynth-legal
 
-# 复制站点内容（包含 .nojekyll 和 .github/workflows/pages.yml）
+# 复制站点内容（包含 .nojekyll）
 cp -R /path/to/Orynth/legal-site/. /tmp/orynth-legal/
 
 cd /tmp/orynth-legal
@@ -37,7 +37,7 @@ git commit -m "Add Orynth privacy policy and support pages"
 git push origin main
 ```
 
-根目录应直接有 `index.html`、`privacy/`、`support/`、`assets/`、`.nojekyll` 和 `.github/workflows/pages.yml`。
+根目录应直接有 `index.html`、`privacy/`、`support/`、`assets/` 和 `.nojekyll`。
 
 本地预览：
 
@@ -47,25 +47,19 @@ python3 -m http.server 8765
 # http://127.0.0.1:8765/
 ```
 
-## 3. 开启 GitHub Pages
+## 3. GitHub Pages（已启用）
 
-仓库已包含 `.github/workflows/pages.yml`，push 到 `main` 后会自动部署。
+Pages 已从 `main` / `(root)` 部署；push 到 `main` 后，GitHub 的 **pages build and deployment** 会自动构建并发布。
 
-- 如果 Actions 的 **Deploy GitHub Pages** 成功，URL 在 Actions run 的 `page_url` 或 Settings → Pages 中。
-- 如果第一次运行提示 Pages 未启用：
-  1. 打开仓库 → **Settings** → **Pages**；
-  2. **Build and deployment** → **Source** 选 **GitHub Actions**；
-  3. 回到 **Actions** → **Deploy GitHub Pages** → **Run workflow**。
-
-也可以改用分支部署：Settings → Pages → Source `Deploy from a branch` → `main` / `(root)`。
-
-项目站点默认地址：
+项目站点地址：
 
 ```text
 https://hdwydh.github.io/orynth-legal/
 https://hdwydh.github.io/orynth-legal/privacy/
 https://hdwydh.github.io/orynth-legal/support/
 ```
+
+如果以后需要重新启用：仓库 → **Settings** → **Pages** → **Source** 选 `Deploy from a branch` → `main` / `(root)` → Save。
 
 > 站点内链接都是**相对路径**，项目站点（带 `/orynth-legal/` 前缀）和自定义域名都能正常工作。
 
