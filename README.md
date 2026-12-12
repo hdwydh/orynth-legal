@@ -15,7 +15,7 @@ Orynth 的隐私政策与支持页静态站点，托管在 GitHub Pages：
 
 ## 1. 联系方式
 
-- 支持邮箱：`hdwydh@163.com`
+- 支持邮箱：`hdwydh@outlook.com`
 - GitHub Issues：`https://github.com/hdwydh/orynth-legal/issues`
 
 如需更换邮箱，改 `privacy/index.html` 与 `support/index.html` 两处即可。
@@ -69,7 +69,7 @@ https://hdwydh.github.io/orynth-legal/support/
 | --- | --- |
 | Privacy Policy URL | `https://hdwydh.github.io/orynth-legal/privacy/` |
 | Support URL | `https://hdwydh.github.io/orynth-legal/support/` |
-| 反馈邮箱（TestFlight） | `hdwydh@163.com` |
+| 反馈邮箱（TestFlight） | `hdwydh@outlook.com` |
 
 外部 TestFlight 也需要 Privacy Policy URL。
 
